@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "Procedural cinemagraph experiments"
 requires-python = ">=3.11"
 dependencies = [
-    "numpy==2.4.6; python_full_version < '3.12'",
-    "numpy==2.5.3; python_full_version >= '3.12'",
+    "numpy==2.5.5; python_full_version < '3.12'",
+    "numpy==2.5.5; python_full_version >= '3.12'",
     "opencv-python-headless==5.1.0.95",
     "pillow==13.0.0",
 ]
