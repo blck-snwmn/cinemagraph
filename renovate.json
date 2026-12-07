@@ -2,5 +2,13 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "local>blck-snwmn/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "numpy 2.5 needs Python 3.12+. Keep the numpy line for Python 3.11 on 2.4.x. Remove this rule when requires-python no longer includes 3.11.",
+      "matchPackageNames": ["numpy"],
+      "matchCurrentVersion": "<2.5",
+      "allowedVersions": "<2.5"
+    }
   ]
 }
